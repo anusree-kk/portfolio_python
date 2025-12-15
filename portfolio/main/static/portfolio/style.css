@@ -1,0 +1,202 @@
+/* =========================
+   ROOT VARIABLES
+========================= */
+
+:root {
+    --primary: #00a8c6;
+    --primary-dark: #008aa3;
+    --dark: #1f2937;
+    --text: #374151;
+    --muted: #6b7280;
+    --light: #f8fafc;
+    --white: #ffffff;
+}
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--white);
+    color: var(--text);
+    line-height: 1.8;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container {
+    width: 92%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    background: var(--white);
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.nav-links a {
+    margin: 0 18px;
+    text-decoration: none;
+    font-size: 1.05rem;
+    color: var(--text);
+    font-weight: 500;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+.contact-btn {
+    background: var(--primary);
+    color: var(--white);
+    padding: 10px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    background: var(--white);
+    padding: 110px 0 90px;
+    text-align: center;
+}
+
+.hero small {
+    display: block;
+    font-size: 1.15rem;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: var(--dark);
+    max-width: 900px;
+    margin: auto;
+}
+
+.hero p {
+    margin-top: 30px;
+    font-size: 1.25rem;
+    color: var(--text);
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* =========================
+   PROCESS / ICON SECTION
+========================= */
+
+.process {
+    background: var(--light);
+    padding: 90px 0;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 50px;
+    text-align: center;
+}
+
+.process-item img {
+    width: 70px;
+    margin-bottom: 20px;
+}
+
+.process-item h4 {
+    font-size: 1.2rem;
+    color: var(--dark);
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.process-item p {
+    color: var(--muted);
+    font-size: 1rem;
+}
+
+/* =========================
+   SECTION HEADINGS
+========================= */
+
+.section-title {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.section-title h2 {
+    font-size: 2.6rem;
+    color: var(--dark);
+}
+
+.section-title p {
+    font-size: 1.1rem;
+    color: var(--muted);
+    margin-top: 10px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #0f172a;
+    color: var(--white);
+    text-align: center;
+    padding: 30px 0;
+    font-size: 0.95rem;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .nav-links {
+        display: none;
+    }
+}
